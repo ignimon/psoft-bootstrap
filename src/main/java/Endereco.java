@@ -1,0 +1,6 @@
+/**
+ * Endereco
+ */
+public class Endereco {
+
+}

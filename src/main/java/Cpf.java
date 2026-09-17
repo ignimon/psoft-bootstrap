@@ -1,0 +1,6 @@
+/**
+ * Cpf
+ */
+public class Cpf {
+
+}
